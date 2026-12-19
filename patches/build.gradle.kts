@@ -37,7 +37,7 @@ patches {
     about {
         name = expectedBundleName
         description = "Craft — Creative Android patches for NeoFilm (FilmCraft) and Spotify (SongCraft, powered by Mornye). New NeoFilm patch update coming soon! Not affiliated with ZERO dev, Spotify, or Morphe."
-        source = "https://github.com/Idoatelunch/NeoFilm-patches"
+        source = "https://github.com/Idoatelunch/Craft"
         author = "Independent Contributor"
         contact = "na"
         website = "na"

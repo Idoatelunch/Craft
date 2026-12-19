@@ -21,7 +21,7 @@ patches {
     about {
         name = bundleName
         description = "Mornye-powered on-device downloader patches for Spotify Android (compatible with Morphe). Brings your own Mornye extension registries."
-        source = "https://github.com/Idoatelunch/NeoFilm-patches"
+        source = "https://github.com/Idoatelunch/Craft"
         author = "Independent Contributor"
         contact = "na"
         website = "na"

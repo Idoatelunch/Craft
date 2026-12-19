@@ -32,9 +32,12 @@ jobs:
           NDK_DIR="$SDK_ROOT/ndk/30.0.16248370"
           if [ ! -d "$NDK_DIR" ]; then
             SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
-            yes | "$SDKMANAGER" "ndk;30.0.16248370"
+            yes | "$SDKMANAGER" "ndk;30.0.16248370" || test "${PIPESTATUS[1]}" -eq 0
           fi
           echo "ANDROID_NDK_HOME=$NDK_DIR" >> "$GITHUB_ENV"
+
+      - name: Fetch pinned Mornye Rust crates
+        run: bash spotify/scripts/fetch-mornye.sh
 
       - name: Setup Rust (ARM64 Android)
         uses: dtolnay/rust-toolchain@stable
@@ -48,9 +51,7 @@ jobs:
           key: mornye-arm64-ndk30
 
       - name: Build SongCraft native Mornye engine
-        run: |
-          bash spotify/scripts/fetch-mornye.sh
-          bash spotify/scripts/build-native.sh
+        run: bash spotify/scripts/build-native.sh
 
       - name: Setup Node.js
         uses: actions/setup-node@v7

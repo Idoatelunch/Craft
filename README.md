@@ -63,7 +63,7 @@ FilmCraft includes an internal PairIP startup compatibility dependency adapted f
 
 ## Getting started
 
-**[FilmCraft releases](https://github.com/Idoatelunch/NeoFilm-patches/releases)** — v1.4.0.
+**[Craft releases](https://github.com/Idoatelunch/Craft/releases)** — FilmCraft v1.4.0 baseline; Craft v1.5.0 adding SongCraft pending release.
 
 - [Installation and data protection](docs/INSTALLATION.md)
 - [Feature guide](docs/USER_GUIDE.md)
