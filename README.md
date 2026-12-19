@@ -1,3 +1,16 @@
+# Craft — Creative Patches
+
+**Creative Android patches compatible with [Morphe](https://github.com/MorpheApp).**
+
+Craft brings together two patch products in one Morphe source:
+
+- **FilmCraft** — Eight photography and customization patches for NeoFilm — Vintage Film Camera (`1.6.5` build `52`, `1.6.6` build `53`, `1.7.1` build `55`). *New NeoFilm patch update coming soon!*
+- **SongCraft** — Built-in song downloads via Mornye for Spotify Android (`9.2.4.2644` build `148916300`), including on-device downloads, browser OAuth sign-in, automatic Local Files activation for local playback inside Spotify, and an optional side-by-side dev clone patch.
+
+> **Release status:** Craft v1.5.0 integration branch (preserves the stable FilmCraft v1.4.0 NeoFilm patches unchanged and adds SongCraft). Detailed public documentation updates are tracked separately.
+
+---
+
 # FilmCraft
 
 **More creative control for NeoFilm — Vintage Film Camera.**
@@ -6,7 +19,7 @@ FilmCraft is an independent, unofficial collection of eight photography and cust
 
 FilmCraft is a hobby project built through vibe coding (AI-assisted development) and tested on a real Android device.
 
-**FilmCraft v1.4.0 · NeoFilm 1.6.5 (52), 1.6.6 (53) & 1.7.1 (55) · Android 8.0 or newer**
+**FilmCraft v1.4.0 baseline · NeoFilm 1.6.5 (52), 1.6.6 (53) & 1.7.1 (55) · Android 8.0 or newer · New NeoFilm patch update coming soon!**
 
 ## Features
 

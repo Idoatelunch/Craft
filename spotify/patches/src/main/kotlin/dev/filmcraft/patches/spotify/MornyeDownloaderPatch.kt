@@ -98,9 +98,10 @@ private val ESPERANTO_FIELDS = mapOf(
 
 @Suppress("unused")
 val mornyeDownloaderPatch = bytecodePatch(
-    name = "Download with Mornye",
+    name = "Built-in song downloads via Mornye",
     description = "Adds SongCraft Mornye (on-device Mornye-powered downloader) to the top of Spotify track, album, and playlist menus, " +
-        "replaces the Premium bottom navigation tab with SongCraft Mornye, and replaces native sign-in buttons with browser OAuth.",
+        "replaces the Premium bottom navigation tab with SongCraft Mornye, replaces native sign-in buttons with browser OAuth, " +
+        "and automatically enables Spotify Local Files so downloaded songs play locally inside Spotify.",
     default = true,
 ) {
     compatibleWith(SPOTIFY_COMPATIBILITY)

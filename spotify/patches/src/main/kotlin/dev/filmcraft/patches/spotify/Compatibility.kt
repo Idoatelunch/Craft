@@ -17,8 +17,8 @@ val SPOTIFY_COMPATIBILITY = Compatibility(
             version = "9.2.4.2644",
             versionCodes = mapOf(SupportedAbi.ARM64_V8A to 148916300),
             minSdk = 24,
-            isExperimental = true,
-            description = "Target Spotify 9.2.4.2644 (build 148916300) for SongCraft Mornye downloader.",
+            isExperimental = false,
+            description = "Verified on Galaxy A35 and Android 15 emulator against Spotify 9.2.4.2644 (build 148916300) for SongCraft Mornye downloader. Other versions are untested.",
         ),
     ),
 )
