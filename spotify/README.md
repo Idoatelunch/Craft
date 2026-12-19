@@ -2,7 +2,7 @@
 
 Spotify patch product inside **Craft — Creative Patches** that embeds a Mornye-powered on-device downloader without running Python, hosting a server, or installing a separate Mornye app.
 
-> **Status:** Integrated into the unified Craft v1.5.0 release branch. Verified end-to-end on Android 15 (API 35) ARM64 emulator and Galaxy A35 (browser OAuth sign-in, track/album/playlist downloads, automatic Local Files activation, and local playback inside Spotify).
+> **Status:** Integrated into the unified Craft v1.5.0 bundle. Prior builds were reported tested on an Android 15 (API 35) ARM64 emulator and Galaxy A35 (browser sign-in, downloads and local playback); the exact final integration APK's device launch was not recorded at the preparation checkpoint. See [testing](../docs/TESTING.md) and [SongCraft user guide](../docs/SONGCRAFT.md).
 
 ## Scope & Target
 
@@ -17,7 +17,7 @@ Spotify patch product inside **Craft — Creative Patches** that embeds a Mornye
 ## Patches
 
 - **`Built-in song downloads via Mornye`** (`default = true`) — Adds SongCraft Mornye to the top of track, album, and playlist menus, replaces the Premium bottom navigation tab with **SongCraft**, replaces native sign-in buttons with browser OAuth (PKCE), and automatically enables Spotify Local Files (`ANDROID_MEDIA_STORE`) once per install with a runtime audio read permission prompt so downloaded tracks play locally inside Spotify.
-- **`SongCraft Spotify Dev clone`** (`default = false`) — Renames package to `com.spotify.music.filmcraftdev` and label to `SongCraft Spotify Dev` with isolated manifest authorities and permissions for safe side-by-side installation.
+- **`SongCraft Spotify Dev clone`** (`default = false`) — Renames package to `com.spotify.music.filmcraftdev` and label to `SongCraft Spotify Dev` with isolated manifest authorities and permissions for separate side-by-side installation; this is not an account or data-safety guarantee.
 
 ## Architecture
 
@@ -40,4 +40,4 @@ Preserved unified bundle: `delivery/<version>/craft-<version>-stable.mpp`.
 
 ## Licensing & Notices
 
-See [NOTICE](NOTICE), `../NOTICE`, and `../LICENSE`.
+See [NOTICE](NOTICE), [root NOTICE](../NOTICE), and [GPL-3.0 license](../LICENSE). Use only authorized installations, trusted extensions and audio you are permitted to download; no Premium entitlements are granted.
